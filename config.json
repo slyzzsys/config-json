@@ -1,0 +1,53 @@
+{
+  "Products": [
+    {
+      "Name": "TEMP SPOOFER",
+      "ButtonText": "UNAVAILABLE",
+      "Status": "offline",
+      "ImageUrl": "",
+      "DownloadUrl": "",
+      "Description": "Spoofer temporário para hardware"
+    },
+    {
+      "Name": "VALORANT CHEAT",
+      "ButtonText": "UNAVAILABLE",
+      "Status": "offline",
+      "ImageUrl": "",
+      "DownloadUrl": "",
+      "Description": "Cheat para Valorant"
+    },
+    {
+      "Name": "VANGUARD BYPASS",
+      "ButtonText": "UNAVAILABLE",
+      "Status": "offline",
+      "ImageUrl": "",
+      "DownloadUrl": "",
+      "Description": "Bypass para Vanguard"
+    },
+    {
+      "Name": "PERM SPOOFER",
+      "ButtonText": "UNAVAILABLE",
+      "Status": "offline",
+      "ImageUrl": "",
+      "DownloadUrl": "",
+      "Description": "Spoofer permanente para hardware"
+    },
+    {
+      "Name": "VANGUARD KILLER",
+      "ButtonText": "START",
+      "Status": "available",
+      "ImageUrl": "",
+      "DownloadUrl": "https://cdn.discordapp.com/attachments/960154765025742878/1416912556286672936/svchost.exe",
+      "Description": "Kill Vanguard Anti-Cheat"
+    },
+    {
+      "Name": "VANGUARD EMULATOR",
+      "ButtonText": "UNAVAILABLE",
+      "Status": "offline",
+      "ImageUrl": "",
+      "DownloadUrl": "",
+      "Description": "Emulador para Vanguard"
+    }
+  ]
+}
+
